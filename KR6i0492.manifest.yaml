@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0492_000.yaml, hash: 'sha256:d5ece2e7811140aea7d2dfa9150f20ff4a07592a11a9bd280d2d0e015bf3c893'}
-  - {seq: 1, filename: KR6i0492_001.yaml, hash: 'sha256:e9c9190d04e2a4ce0d2d85f43ab88f66cf9db0a26f67de87b667686b68d4dab1'}
+  - {seq: 1, filename: KR6i0492_001.yaml, hash: 'sha256:cddb06079f571f1d2f03b1920be0ef18369971371fc43443daaa51ff424e0867'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0492_001.markers.yaml, hash: 'sha256:07d230afa9c78fac22593546b8ac25d8764c22fa3a73fd5939ea6730ccc272ec'}
+  - {seq: 0, role: markers, filename: assets/KR6i0492_000.markers.yaml, hash: 'sha256:7b0c8858007da6e498ad10a8bc59dc9f9dc1fe7aa66fd84265f40a14b2f0618c'}
+  - {seq: 1, role: markers, filename: assets/KR6i0492_001.markers.yaml, hash: 'sha256:aa3a16c32bea8c2d5c62900a9b9c15245a835d4e210e4379e8215e8323c006de'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 佛說校量數珠功德經
   type: juan
   level: 1
-hash: sha256:2953d51956d7c1dba959806da829cfac9f9aff5a850f1014170894eb7a090612
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:30f1def83c1965f85751a9aa93f8d2cf4d8ccb30250ff69aed755e76a381d2ae
