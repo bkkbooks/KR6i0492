@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0492/v1
 canonical_location: https://kanripo.org/bkk/KR6i0492/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說校量數珠功德經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0492_000.yaml, hash: 'sha256:d5ece2e7811140aea7d2dfa9150f20ff4a07592a11a9bd280d2d0e015bf3c893'}
-  - {seq: 1, filename: KR6i0492_001.yaml, hash: 'sha256:cddb06079f571f1d2f03b1920be0ef18369971371fc43443daaa51ff424e0867'}
+  - {seq: 1, filename: KR6i0492_001.yaml, hash: 'sha256:00b01db3590b971c17ce0cb863520dab748ba55fa2f15c20c0aeea1cac690973'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0492_000.markers.yaml, hash: 'sha256:7b0c8858007da6e498ad10a8bc59dc9f9dc1fe7aa66fd84265f40a14b2f0618c'}
-  - {seq: 1, role: markers, filename: assets/KR6i0492_001.markers.yaml, hash: 'sha256:aa3a16c32bea8c2d5c62900a9b9c15245a835d4e210e4379e8215e8323c006de'}
+  - {seq: 1, role: markers, filename: assets/KR6i0492_001.markers.yaml, hash: 'sha256:828dc44d0b87f35d38e09cfc250328bd52ba728aa45e01730fe8276bf530e2f4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 佛說校量數珠功德經
   type: juan
   level: 1
-hash: sha256:30f1def83c1965f85751a9aa93f8d2cf4d8ccb30250ff69aed755e76a381d2ae
+hash: sha256:337d578a511c9910c4c01bd7055659d77fd95ed0975b8d6a3c3aff5c913b3d98
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
